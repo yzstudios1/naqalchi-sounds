@@ -1,0 +1,313 @@
+{
+  "version": "0.1.0",
+  "rate": 32000,
+  "files": [
+    {
+      "id": "bakra",
+      "group": "sounds",
+      "file": "sounds/bakra.wav",
+      "sha256": "04fd86d4355671edf8008da4f4f805a4c1b2468d8d08f12e216457217a8c61be",
+      "seconds": 2,
+      "pitched": true
+    },
+    {
+      "id": "billi",
+      "group": "sounds",
+      "file": "sounds/billi.wav",
+      "sha256": "33b0568917cac6338da7a7058eb3a87dae7806823ee28099348b1a358ddf46fd",
+      "seconds": 2.13,
+      "pitched": true
+    },
+    {
+      "id": "cooker",
+      "group": "sounds",
+      "file": "sounds/cooker.wav",
+      "sha256": "c5f65cc357e2a978ad2a4103122a4de3bb2b4aea4298617ca2ab0d7c4dd8eff8",
+      "seconds": 2.22,
+      "pitched": false
+    },
+    {
+      "id": "cycle",
+      "group": "sounds",
+      "file": "sounds/cycle.wav",
+      "sha256": "e6e47eedd02e7bbd1093f8e5d60b63076de04c67de6cd54ef8601d6b9e0f3b28",
+      "seconds": 2.21,
+      "pitched": false
+    },
+    {
+      "id": "darwaza",
+      "group": "sounds",
+      "file": "sounds/darwaza.wav",
+      "sha256": "d5704c0e8b2297ff1f886cbb1f8180fdcdf2870cc8d7beea866c12678cea7ef8",
+      "seconds": 2.94,
+      "pitched": true
+    },
+    {
+      "id": "dhol",
+      "group": "sounds",
+      "file": "sounds/dhol.wav",
+      "sha256": "e619548d0ed2929de76feb9c1c84d47be4d2f1fe1a81dc1332e0e710c747276f",
+      "seconds": 2.3,
+      "pitched": false
+    },
+    {
+      "id": "gadha",
+      "group": "sounds",
+      "file": "sounds/gadha.wav",
+      "sha256": "1e752e9ca60c869c44c5ecb46c0ebf8759d93b33d9764300d0579ede0e629825",
+      "seconds": 2.12,
+      "pitched": true
+    },
+    {
+      "id": "ghubbara",
+      "group": "sounds",
+      "file": "sounds/ghubbara.wav",
+      "sha256": "117ebe79ce539c9d7f0e3265935ba2c61a1976c302e3dbf7ccf8ad1590e618fd",
+      "seconds": 2.23,
+      "pitched": false
+    },
+    {
+      "id": "kawwa",
+      "group": "sounds",
+      "file": "sounds/kawwa.wav",
+      "sha256": "ab3a92263f8e66a667293096895a38013c2d131097f7dec161fb30a7b3a5c94d",
+      "seconds": 2.11,
+      "pitched": false
+    },
+    {
+      "id": "kharrate",
+      "group": "sounds",
+      "file": "sounds/kharrate.wav",
+      "sha256": "91ea35fc48dde007261b788351b26dc65a25383670982592b6472b5707e53e91",
+      "seconds": 2.69,
+      "pitched": false
+    },
+    {
+      "id": "machhar",
+      "group": "sounds",
+      "file": "sounds/machhar.wav",
+      "sha256": "5136b566d911b3bf7717cc7590fad225f1352972ebf34bd0864da6deb00d1401",
+      "seconds": 2.5,
+      "pitched": false
+    },
+    {
+      "id": "mendak",
+      "group": "sounds",
+      "file": "sounds/mendak.wav",
+      "sha256": "76d4a8eec913d0084cde1f145e4b34e3a8f235a47b063c71c7d8cedd693e6e3f",
+      "seconds": 1.67,
+      "pitched": false
+    },
+    {
+      "id": "mor",
+      "group": "sounds",
+      "file": "sounds/mor.wav",
+      "sha256": "a3834882a230cb8a9d102eb384593fa6954f615ccb2412083e010c10afe4d421",
+      "seconds": 2.44,
+      "pitched": true
+    },
+    {
+      "id": "murgha",
+      "group": "sounds",
+      "file": "sounds/murgha.wav",
+      "sha256": "3c8b8e4f5b0225c3e2d7cf8fd87f7b3f5b18c185ce114e8430efee07ba929798",
+      "seconds": 2.14,
+      "pitched": true
+    },
+    {
+      "id": "oont",
+      "group": "sounds",
+      "file": "sounds/oont.wav",
+      "sha256": "74f16da71cf81cec5d90a6a0db291b024c5f13417718d5051ab83abd83f1483d",
+      "seconds": 2.59,
+      "pitched": false
+    },
+    {
+      "id": "rail",
+      "group": "sounds",
+      "file": "sounds/rail.wav",
+      "sha256": "64b93525eb480e2c9ea1357306aaafe0c777fb1f6346fdc267beaac9b13f2eda",
+      "seconds": 2.64,
+      "pitched": true
+    },
+    {
+      "id": "rickshaw",
+      "group": "sounds",
+      "file": "sounds/rickshaw.wav",
+      "sha256": "ef50e76138e3ef19824f4139dcc78c7825870714f382c896054dd55aac177c9a",
+      "seconds": 1.94,
+      "pitched": true
+    },
+    {
+      "id": "scooter",
+      "group": "sounds",
+      "file": "sounds/scooter.wav",
+      "sha256": "eae4e35b27dcc60b0856d084ea12e01581e694700ad704334099fc2b4b0fe331",
+      "seconds": 2.42,
+      "pitched": false
+    },
+    {
+      "id": "shehnai",
+      "group": "sounds",
+      "file": "sounds/shehnai.wav",
+      "sha256": "7dee5ee5bb255e63b54101691eb9fba81024a23acf273abb4918de0ee21bf90a",
+      "seconds": 2.62,
+      "pitched": true
+    },
+    {
+      "id": "truck",
+      "group": "sounds",
+      "file": "sounds/truck.wav",
+      "sha256": "c41ad52459a018f68dabc2f89696406e2fa7fe5a596964ec34d3475ffa648b68",
+      "seconds": 2.902,
+      "pitched": false
+    },
+    {
+      "id": "dha",
+      "group": "fx",
+      "file": "fx/dha.wav",
+      "sha256": "8c252894fabf964e000445db8315f054f23d96305c7c6be1f2431f87941a74ad",
+      "seconds": 0.255
+    },
+    {
+      "id": "ghanti",
+      "group": "fx",
+      "file": "fx/ghanti.wav",
+      "sha256": "457ecc0b9e90a8565c395696d505132c6bfa600eb183e305acd084f22c7e37e4",
+      "seconds": 0.83
+    },
+    {
+      "id": "gong",
+      "group": "fx",
+      "file": "fx/gong.wav",
+      "sha256": "1d39d3c9fcb9d2a44be5cea943bcb561af5384e13000e24de8fb1a603648582f",
+      "seconds": 3.95
+    },
+    {
+      "id": "hansi",
+      "group": "fx",
+      "file": "fx/hansi.wav",
+      "sha256": "e997321578e9aeeb02ac650468346638b6a935f19b9215ec5c821d57dca65083",
+      "seconds": 2.1
+    },
+    {
+      "id": "hawa",
+      "group": "fx",
+      "file": "fx/hawa.wav",
+      "sha256": "78bfcaa06911207349ce45723f46c23a12ac8cf28aa58a21246b444d13402136",
+      "seconds": 1.1
+    },
+    {
+      "id": "jeet",
+      "group": "fx",
+      "file": "fx/jeet.wav",
+      "sha256": "360fcbc1840cc1833fb9c24b4cf8e2c7fb4904061ad361c131d61f9760ff45d5",
+      "seconds": 8.02
+    },
+    {
+      "id": "jheengur",
+      "group": "fx",
+      "file": "fx/jheengur.wav",
+      "sha256": "ca2c1e5f38cb1a3090f284223d336dd1a59d13a52298ee178efa6071b0ed4697",
+      "seconds": 2
+    },
+    {
+      "id": "khat",
+      "group": "fx",
+      "file": "fx/khat.wav",
+      "sha256": "c16c99b1bca43e3506db41ae82bea2016cf2cbc040cf51cac62ac7b0f55cc79c",
+      "seconds": 0.17
+    },
+    {
+      "id": "peepee",
+      "group": "fx",
+      "file": "fx/peepee.wav",
+      "sha256": "c3e229f5d64ad096cae86866edf1aa544805fa586add5f71bb826389a9214bdf",
+      "seconds": 0.52
+    },
+    {
+      "id": "pop",
+      "group": "fx",
+      "file": "fx/pop.wav",
+      "sha256": "0cbf5c701c22ba5b80bfb73ed062b290c93bb771f9c14f0a662f9f5eaee2aa4f",
+      "seconds": 0.37
+    },
+    {
+      "id": "seeti",
+      "group": "fx",
+      "file": "fx/seeti.wav",
+      "sha256": "5448f81eca605a735423438fb8a05c5a8bbf434fe141799ec356b0e3c35f6388",
+      "seconds": 0.72
+    },
+    {
+      "id": "ta",
+      "group": "fx",
+      "file": "fx/ta.wav",
+      "sha256": "3cbb31f326f9c15da1842cf75e28467b7aef094e4a909d4eb617b9974d46d1ac",
+      "seconds": 0.12
+    },
+    {
+      "id": "taali",
+      "group": "fx",
+      "file": "fx/taali.wav",
+      "sha256": "336fdd6b3b0ed455c990fbf8c44df224f337f3a33e4956c41c6ba34c2737a26c",
+      "seconds": 1.86
+    },
+    {
+      "id": "yeah",
+      "group": "fx",
+      "file": "fx/yeah.wav",
+      "sha256": "21924290456a19ff842f3052a63e1d22f251272a7722a0c27215fa9a313cfe13",
+      "seconds": 1.2
+    },
+    {
+      "id": "bazaar",
+      "group": "loops",
+      "file": "loops/bazaar.wav",
+      "sha256": "fe011b86ab3325b91c2a18c7a91585f2ea909615f96b47956e82489a5a0e8bad",
+      "seconds": 9.35
+    },
+    {
+      "id": "darzi",
+      "group": "loops",
+      "file": "loops/darzi.wav",
+      "sha256": "712c19e41e3fd940a4c69b5ee3ebef7a3c8eb95112d68ef5fb3fe0d070d86adf",
+      "seconds": 8.2
+    },
+    {
+      "id": "dhaba",
+      "group": "loops",
+      "file": "loops/dhaba.wav",
+      "sha256": "325c909df7eef07ac05006262e93adbc61848eb824a17083d03f5926267220f3",
+      "seconds": 12
+    },
+    {
+      "id": "dhun",
+      "group": "loops",
+      "file": "loops/dhun.wav",
+      "sha256": "6b790c989439f4380458f46b57863687e415d09b13e2b82e2d1a92b037716c9f",
+      "seconds": 10.933
+    },
+    {
+      "id": "gali",
+      "group": "loops",
+      "file": "loops/gali.wav",
+      "sha256": "d379f162be2c4a5cb7c72c0b90961999bb19481659fddae2ef0f11a3b053dbb1",
+      "seconds": 11
+    },
+    {
+      "id": "mela",
+      "group": "loops",
+      "file": "loops/mela.wav",
+      "sha256": "45d802a18f35c531a05409c78242e6683adbbf25e7cd10fa71fa3dfbf393a842",
+      "seconds": 13
+    },
+    {
+      "id": "studio",
+      "group": "loops",
+      "file": "loops/studio.wav",
+      "sha256": "89908d219d8ffcf807f3f4b4303831234dc549bed249a82783dca5451d52f4ce",
+      "seconds": 8.298
+    }
+  ]
+}
